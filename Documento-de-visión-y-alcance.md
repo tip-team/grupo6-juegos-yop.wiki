@@ -1,0 +1,43 @@
+![](https://bit.ly/2TUG6LG)
+# Proyecto Juegos Yop
+
+*	INTRODUCCIÓN	
+*	ENUNCIADO DEL PROBLEMA	
+    * Necesidad	
+    * Problemas y Motivación	
+* SOLUCIÓN PROPUESTA	
+    * Objetivos	
+    * Alcance    
+
+## INTRODUCCIÓN
+
+---
+
+El presente documento tiene por objeto documentar la visión general del proyecto.
+
+## ENUNCIADO DEL PROBLEMA
+
+---
+
+##### Necesidad
+
+La cooperativa de trabajo infinity rotomolding necesita una web para su división de juguetes (Juegos Yop) en la cual los futuros clientes puedan adquirir sus productos. 
+
+##### Problemas y Motivación
+
+Cuando un cliente ve un producto en la web  y esta interesado en comprarlo debe ir a la sección de contacto y llamar por teléfono a la empresa para poder adquirirlo. En el caso de querer abonar el producto con tarjeta, desde la empresa, se le crea una publicación en mercado libre y se le pide al cliente que la compre.
+
+## SOLUCIÓN PROPUESTA
+
+---
+
+##### Objetivos
+
+El objetivo es crear y/o modificar la pagina web existente para que los clientes puedan adquirir los productos de manera online. 
+
+##### Alcance
+
+El alcance del proyecto contempla el desarrollo de una web. El proyecto será ejecutado dentro de un plazo de 4 meses posteriores a su aprobación, con incrementos basados en iteraciones de 7 días de duración.  
+La primera iteración consistirá en la entrega del backlog de tareas para realizar una POC (prueba de concepto). El POC sera entregado en la 3 iteración.  
+El código fuente y estructura de las aplicaciones, servicios web y base de datos serán provistos dentro del sistema de control de versiones github.  
+Se proveerá la documentación correspondiente a la plataforma. 
