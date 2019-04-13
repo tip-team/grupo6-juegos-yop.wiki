@@ -1,8 +1,9 @@
-## Tecnologías utilizadas
-Para el backend se utiliza JAVA Spring Boot.
+## Tecnologías Utilizadas
+Para la gestión y construcción del proyecto utilizamos _**MAVEN**_ y como lenguaje de programación _**JAVA 8**_.
+También utilizamos _**SPRING BOOT**_ para realizar inversión de control e inyección de dependencias y _**JERSEY**_ para exponer nuestra API REST.
 
-## Como instalar el entorno
-Realizar un git clone del proyecto [https://github.com/tip-team/grupo6-juegos-yop-backend](https://github.com/tip-team/grupo6-juegos-yop-backend) sobre la rama master.
+## Instalación del entorno
+Realizar un git clone del proyecto [https://github.com/tip-team/grupo6-juegos-yop-backend](https://github.com/tip-team/grupo6-juegos-yop-backend).
 
 Luego debe editar el archivo _**configuration.properties**_ que se encuentra en _**src/main/resources**_, descomentar la segunda línea y setear el valor del _**ACCESS_TOKEN**_ con el access token que te provee Mercado Pago con tu cuenta.
 
