@@ -9,3 +9,5 @@ Luego debe editar el archivo _**configuration.properties**_ que se encuentra en 
 
 Para finalizar se debe realizar el build del proyecto y luego correr el archivo Application que se encuentra en _**src/main/java**_ en el paquete _**ar.edu.unq.tip.grupo6.app**_.
 
+## Ejemplo en Eclipse
+![](https://github.com/tip-team/grupo6-juegos-yop/blob/master/entornoBackend.gif)
