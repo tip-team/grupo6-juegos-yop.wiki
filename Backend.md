@@ -1,4 +1,4 @@
-## Tecnologías Utilizadas
+## Tecnologías utilizadas
 Para la gestión y construcción del proyecto utilizamos _**MAVEN**_ y como lenguaje de programación _**JAVA 8**_.
 También utilizamos _**SPRING BOOT**_ para realizar inversión de control e inyección de dependencias y _**JERSEY**_ para exponer nuestra API REST.
 
