@@ -16,22 +16,23 @@ El objetivo es crear una web para que los clientes puedan adquirir los productos
 
 ## POC
 
-Para la prueba de concepto se presentara una web en heroku desde la cual un cliente encontrara un producto y un botón comprar. Al hacer click en dicho botón sera enviado a procesar el pago en Mercado Pago
+Para la prueba de concepto se presentara una web en heroku desde la cual un cliente encontrará un producto y un botón comprar. Al hacer click en dicho botón sera enviado a procesar el pago en Mercado Pago.
 
 ### Arquitectura
 
-La arquitectura utilizada es frontend-backend
+La arquitectura utilizada es frontend-backend.
 
 ### Tecnologías utilizadas
 
-Frontend: Se desarrollo un aplicación utilizando Angular 7, Angular Material y Express para el servidor web.
+__Frontend__: Se desarrollo una aplicación utilizando Angular 7, Angular Material y Express para el servidor web.
 
-Backend: Se desarrollo un aplicación utilizando Java Spring Boot, la misma otorga servicios via API en http://localhost:8080/api
+__Backend__: Se desarrollo una aplicación utilizando Java 8, Spring Boot y Jersey. La misma otorga servicios via API en http://localhost:8080/api.
 
-Servicios API:
+__Servicios API__:
 
-| Method | URL | Funcion |
-|---|---|---|
-| GET | api/mp/obtenerUrlPago?id={number}&titulo={string}&precio={number} | Devuelve un link para realizar un pago |
+| Method |             URL            |                                Response                                |
+|:------:|:--------------------------:|:----------------------------------------------------------------------:|
+|   GET  |        api/productos       | { "id": Integer, "nombre": String, "precio": Float, "imagen": String } |
+|   GET  | api/mp/obtenerUrlPago/{id} |                         { "urlPago": string  }                         |
 
-Persistencia: Por el momento no se cuenta con persistencia.
+**Persistencia**: Por el momento no se cuenta con persistencia.
