@@ -39,3 +39,6 @@ __Servicios API__:
 |   GET  | api/mp/obtenerUrlPago/{id} |                         { "urlPago": string  }                         |
 
 **Persistencia**: Por el momento no se cuenta con persistencia.
+
+### Diagrama de casos de uso
+![](https://i.ibb.co/QYrX3gz/Casos-De-Uso-3.png)
