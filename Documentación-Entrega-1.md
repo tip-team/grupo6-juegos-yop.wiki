@@ -40,3 +40,6 @@ __Servicios API__:
 falta agregar los nuevos
 
 **Persistencia**: Se decide utilizar bases de datos relacionales y para el proyecto se utiliza postgres.
+
+### Diagrama de casos de uso
+![](https://i.ibb.co/vvTRQkN/Casos-De-Uso-2.png)
