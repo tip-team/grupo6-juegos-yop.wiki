@@ -33,13 +33,18 @@ __Backend__: Se desarrollo una aplicación utilizando Java 8, Spring Boot y Jers
 
 __Servicios API__:
 
-| Method |             URL            |                                Response                                |
+| Method |             URL            |                                Response / Request                      |
 |:------:|:--------------------------:|:----------------------------------------------------------------------:|
-|   GET  |        api/productos       | { "id": Integer, "nombre": String, "precio": Float, "imagen": String } |
-|   GET  | api/mp/obtenerUrlPago/{id} |                         { "urlPago": string  }                         |
-falta agregar los nuevos
+| GET    | api/productos              | { "id": Integer, "nombre": String, "precio": Float, "imagen": String } |
+| GET    | api/productos/{id}         | { "id": id, "nombre": title, "precio": cost, "imagen": url }           |
+| PUT    | api/productos/{id}         | { "nombre": title, "precio": cost, "imagen": url }                     |
+| POST   | api/productos              | { "nombre": title, "precio": cost, "imagen": url }                     |
+| DELETE | api/productos/{id}         |                                                                        |
+| GET    | api/mp/obtenerUrlPago/{id} | { "urlPago": string  }                                                 |
+| POST   | auth/token                 | { "username": username, "password ": password }                        |
+
 
 **Persistencia**: Se decide utilizar bases de datos relacionales y para el proyecto se utiliza postgres.
 
 ### Diagrama de casos de uso
-![](https://i.ibb.co/vvTRQkN/Casos-De-Uso-2.png)
+![](https://i.ibb.co/x2DKzzR/Casos-De-Uso-2-1.png)
