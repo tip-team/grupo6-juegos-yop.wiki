@@ -19,7 +19,7 @@ El objetivo es crear una web para que los clientes puedan adquirir los productos
 
 ## Entrega 1
 
-blavvlabla
+En esta entrega se suman las funcionalidades de API en backend para CRUD, JWT, Notificaciones de MP y la persistencia en postgres y CD en heroku
 
 ### Arquitectura
 
