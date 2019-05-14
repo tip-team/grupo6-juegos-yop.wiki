@@ -1,3 +1,3 @@
 Diagrama de Arquitectura  
 
-![](https://i.ibb.co/YWs2x6y/Diagrama-de-arquitectura.png)
+![](https://i.ibb.co/CvcHFxj/Untitled-Diagram-2.png)
