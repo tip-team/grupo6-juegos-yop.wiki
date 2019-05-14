@@ -33,18 +33,23 @@ __Backend__: Se desarrollo una aplicación utilizando Java 8, Spring Boot y Jers
 
 __Servicios API__:
 
+DATA:
+producto = { "id": i, "nombre": n, "precio": p, "imagen": i, "habilitado"; h }
+pago = { "idCompra": i, "nombreProducto": n, "monto": m, "montoRecibido": r, "estadoDePago": e,"fecha": f, "email": e }
+
 | Method |             URL            |                                Response / Request                      |
 |:------:|:--------------------------:|:----------------------------------------------------------------------:|
-| GET    | api/productos              | { "id": Integer, "nombre": String, "precio": Float, "imagen": String } |
-| GET    | api/productos/{id}         | { "id": id, "nombre": title, "precio": cost, "imagen": url }           |
-| PUT    | api/productos/{id}         | { "nombre": title, "precio": cost, "imagen": url }                     |
-| POST   | api/productos              | { "nombre": title, "precio": cost, "imagen": url }                     |
+| GET    | api/productos              | { "producto": producto }                                               |
+| GET    | api/productos/{id}         | { "producto": producto }                                               |
+| PUT    | api/productos/{id}         | { "producto": producto }                                               |
+| POST   | api/productos              | { "producto": producto }                                               |
 | DELETE | api/productos/{id}         |                                                                        |
-| GET    | api/mp/obtenerUrlPago/{id} | { "urlPago": string  }                                                 |
+| GET    | api/mp/obtenerUrlPago      | { "id": i, "email": e}                                                 |
 | POST   | auth/token                 | { "username": username, "password ": password }                        |
-
+| POST   | api/mp/notifications       | { "id": i, "type": t}                                                  |
+| GET    | api/pagos                  | { "pago": pago }                                                       |
 
 **Persistencia**: Se decide utilizar bases de datos relacionales y para el proyecto se utiliza postgres.
 
 ### Diagrama de casos de uso
-![](https://i.ibb.co/x2DKzzR/Casos-De-Uso-2-1.png)
+![](https://i.ibb.co/gMvs426/Casos-De-Uso-2-1-1.png)
