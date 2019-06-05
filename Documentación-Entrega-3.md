@@ -19,7 +19,7 @@ El objetivo es crear una web para que los clientes puedan adquirir los productos
 
 ## Entrega 3
 
-poner datos
+Durante esta entrega se trabajo en la parte de contacto, con su respectivo procesamiento de email. Por otro lado se trabajo para mejorar la performance de la aplicación.
 
 ### Arquitectura
 
@@ -52,4 +52,4 @@ pago = { "idCompra": i, "nombreProducto": n, "monto": m, "montoRecibido": r, "es
 **Persistencia**: Se decide utilizar bases de datos relacionales y para el proyecto se utiliza postgres.
 
 ### Diagrama de casos de uso
-![](https://i.ibb.co/gMvs426/Casos-De-Uso-2-1-1.png)
+![](https://i.ibb.co/gWDTjJx/Casos-De-Uso-2-1-1-1.png)
