@@ -38,6 +38,6 @@ El objetivo es crear y/o modificar la pagina web existente para que los clientes
 ##### Alcance
 
 El alcance del proyecto contempla el desarrollo de una web. El proyecto será ejecutado dentro de un plazo de 4 meses posteriores a su aprobación, con incrementos basados en iteraciones de 7 días de duración.  
-La primera iteración consistirá en la entrega del backlog de tareas para realizar una POC (prueba de concepto). El POC sera entregado en la 3 iteración.  
+La primera iteración consistirá en la entrega del backlog de tareas para realizar una POC (prueba de concepto). El POC sera entregado en la 1 iteración.  
 El código fuente y estructura de las aplicaciones, servicios web y base de datos serán provistos dentro del sistema de control de versiones github.  
 Se proveerá la documentación correspondiente a la plataforma. 
