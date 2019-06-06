@@ -1,8 +1,9 @@
 Diagrama de Casos de Uso
 
-![](https://i.ibb.co/x2DKzzR/Casos-De-Uso-2-1.png)
+![](https://i.ibb.co/gWDTjJx/Casos-De-Uso-2-1-1-1.png)
 
 Comprar producto: El usuario ingresa a la pagina y compra un producto.  
+Contactar: El usuario ingresa a la pagina y completa el formulario de contacto.  
 
 API CRUD productos:  
 * Se obtiene vía GET la lista de productos.  
@@ -10,6 +11,9 @@ API CRUD productos:
 * Se crea producto vía POST.  
 * Se actualiza producto vía PUT.  
 * Se elimina un producto vía DELETE.  
+
+API ventas:  
+* Se obtiene vía GET la lista de ventas.  
 
 API Recibir notificación de MP: Recibe notificaciones vía POST desde MP.  
 
