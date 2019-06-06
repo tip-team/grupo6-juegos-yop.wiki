@@ -19,7 +19,12 @@ El objetivo es crear una web para que los clientes puedan adquirir los productos
 
 ## Entrega 3
 
-Durante esta entrega se trabajo en la parte de contacto, con su respectivo procesamiento de email. Por otro lado se trabajo para mejorar la performance de la aplicación.
+Durante esta entrega se trabajo en la parte de contacto, con su respectivo procesamiento de email, se agregaron nuevos datos de usuario requeridos por el cliente. Por otro lado se trabajo para mejorar la performance de la aplicación y se tomaron las siguientes acciones:
+-Revisión integral de tiempos en el backend y en el frontend usando tools.pingdom.com
+-Mejoras en el código.
+-Compresión de imágenes.
+-Activacion de gzip compression en backend y frontend.
+-Uso de AOT en el frontend.
 
 ### Arquitectura
 
