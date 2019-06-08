@@ -41,9 +41,12 @@ __Backend__: Se desarrolló una aplicación utilizando Java 8, Spring Boot y Jer
 
 __Servicios API__:
 
-DATA:  
+DATA:
+
+```js
 producto = { "id": i, "nombre": n, "precio": p, "imagen": i, "habilitado"; h }  
 pago = { "idCompra": i, "nombreProducto": n, "monto": m, "montoRecibido": r, "estadoDePago": e,"fecha": f, "email": e }
+```
 
 | Method |             URL            |                                Response / Request                      |
 |:------:|:--------------------------:|:----------------------------------------------------------------------:|
