@@ -28,7 +28,6 @@ Durante esta entrega se trabajo en la parte de contacto, con su respectivo proce
 - Uso de AOT en el frontend.  
 - Migración del frontend a Google Cloud Platform.  
 
-
 ### Arquitectura
 
 La arquitectura utilizada es frontend-backend.
@@ -44,8 +43,23 @@ __Servicios API__:
 DATA:
 
 ```js
-producto = { "id": i, "nombre": n, "precio": p, "imagen": i, "habilitado"; h }  
-pago = { "idCompra": i, "nombreProducto": n, "monto": m, "montoRecibido": r, "estadoDePago": e,"fecha": f, "email": e }
+producto = { 
+  "id": i, 
+  "nombre": n, 
+  "precio": p, 
+  "imagen": i, 
+  "habilitado"; h 
+}
+  
+pago = { 
+  "idCompra": i, 
+  "nombreProducto": n, 
+  "monto": m, 
+  "montoRecibido": r, 
+  "estadoDePago": e,
+  "fecha": f, 
+  "email": e 
+}
 ```
 
 | Method |             URL            |                                Response / Request                      |
