@@ -77,4 +77,4 @@ pago = {
 **Persistencia**: Se decide utilizar bases de datos relacionales y para el proyecto se utiliza postgres.
 
 ### Diagrama de casos de uso
-![](https://i.ibb.co/gWDTjJx/Casos-De-Uso-2-1-1-1.png)
+![](https://i.ibb.co/ZfRN3k5/Casos-De-Uso-2-1-1-1-1.png)
