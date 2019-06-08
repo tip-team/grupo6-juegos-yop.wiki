@@ -19,14 +19,14 @@ El objetivo es crear una web para que los clientes puedan adquirir los productos
 
 ## Entrega 3
 
-Durante esta entrega se trabajo en la parte de contacto, con su respectivo procesamiento de email también se agregaron nuevos datos de usuario requeridos por el cliente.  
-Por otro lado se trabajo para mejorar la performance de la aplicación y se tomaron las siguientes acciones:  
--Revisión integral de tiempos en el backend y en el frontend usando tools.pingdom.com  
--Mejoras en el código.  
--Compresión de imágenes.  
--Activación de gzip compression en backend y frontend.  
--Uso de AOT en el frontend.  
--Migración del frontend a Google Cloud Platform.  
+Durante esta entrega se trabajo en la parte de contacto, con su respectivo procesamiento de email también se agregaron nuevos datos de usuario requeridos por el cliente. Por otro lado se trabajó para mejorar la performance de la aplicación y se tomaron las siguientes acciones:  
+
+- Revisión integral de tiempos en el backend y en el frontend usando tools.pingdom.com  
+- Mejoras en el código.  
+- Compresión de imágenes.  
+- Activación de gzip compression en backend y frontend.  
+- Uso de AOT en el frontend.  
+- Migración del frontend a Google Cloud Platform.  
 
 
 ### Arquitectura
@@ -35,9 +35,9 @@ La arquitectura utilizada es frontend-backend.
 
 ### Tecnologías utilizadas
 
-__Frontend__: Se desarrollo una aplicación utilizando Angular 7, Angular Material y Express para el servidor web.
+__Frontend__: Se desarrolló una aplicación utilizando Angular 7, Angular Material y Express para el servidor web.
 
-__Backend__: Se desarrollo una aplicación utilizando Java 8, Spring Boot y Jersey. La misma otorga servicios via API en http://localhost:8080/api.
+__Backend__: Se desarrolló una aplicación utilizando Java 8, Spring Boot y Jersey. La misma otorga servicios vía API en http://localhost:8080/api.
 
 __Servicios API__:
 
