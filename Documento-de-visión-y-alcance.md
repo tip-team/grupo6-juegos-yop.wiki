@@ -21,7 +21,7 @@ El presente documento tiene por objeto documentar la visión general del proyect
 
 ##### Necesidad
 
-La cooperativa de trabajo infinity rotomolding necesita una web para su división de juguetes (Juegos Yop) en la cual los futuros clientes puedan adquirir sus productos. 
+La cooperativa de trabajo infinity rotomolding necesita una aplicación web para su división de juguetes (Juegos Yop) en la cual los futuros clientes puedan adquirir sus productos. 
 
 ##### Problemas y Motivación
 
