@@ -33,11 +33,11 @@ Cuando un cliente ve un producto en la web  y esta interesado en comprarlo debe 
 
 ##### Objetivos
 
-El objetivo es crear y/o modificar la pagina web existente para que los clientes puedan adquirir los productos de manera online. 
+El objetivo es crear aplicación web para que los clientes puedan adquirir los productos de manera online. 
 
 ##### Alcance
 
-El alcance del proyecto contempla el desarrollo de una web. El proyecto será ejecutado dentro de un plazo de 4 meses posteriores a su aprobación, con incrementos basados en iteraciones de 7 días de duración.  
-La primera iteración consistirá en la entrega del backlog de tareas para realizar una POC (prueba de concepto). El POC sera entregado en la 1 iteración.  
+El alcance del proyecto contempla el desarrollo de una aplicación web con diseño responsive para ser utilizada en navegadores desktop y mobile. El proyecto será ejecutado dentro de un plazo de 4 meses posteriores a su aprobación, con incrementos basados en iteraciones de un mes de duración.  
+La primera iteración consistirá en la entrega de una prueba de concepto (POC). La cuarta iteración sera la entrega final del proyecto.    
 El código fuente y estructura de las aplicaciones, servicios web y base de datos serán provistos dentro del sistema de control de versiones github.  
 Se proveerá la documentación correspondiente a la plataforma. 
