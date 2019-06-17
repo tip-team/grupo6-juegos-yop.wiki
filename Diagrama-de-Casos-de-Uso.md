@@ -1,6 +1,6 @@
 Diagrama de Casos de Uso
 
-![](https://i.ibb.co/gWDTjJx/Casos-De-Uso-2-1-1-1.png)
+![](https://i.ibb.co/gzXCC5h/Casos-De-Uso-2-1-1-1-1-1.png)
 
 Comprar producto: El usuario ingresa a la pagina y compra un producto.  
 Contactar: El usuario ingresa a la pagina y completa el formulario de contacto.  
