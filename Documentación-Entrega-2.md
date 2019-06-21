@@ -34,8 +34,26 @@ __Backend__: Se desarrollo una aplicación utilizando Java 8, Spring Boot y Jers
 __Servicios API__:
 
 DATA:  
-producto = { "id": i, "nombre": n, "precio": p, "imagen": i, "habilitado"; h }  
-pago = { "idCompra": i, "nombreProducto": n, "monto": m, "montoRecibido": r, "estadoDePago": e,"fecha": f, "email": e }
+```js
+producto = { 
+  "id": i,
+  "nombre": n, 
+  "precio": p,
+  "imagen": i, 
+  "habilitado": h;
+}
+
+pago = { 
+  "idCompra": i, 
+  "nombreProducto": n, 
+  "monto": m, 
+  "montoRecibido": r, 
+  "estadoDePago": e,
+  "fecha": f, 
+  "email": e 
+}
+```
+
 
 | Method |             URL            |                                Response / Request                      |
 |:------:|:--------------------------:|:----------------------------------------------------------------------:|
