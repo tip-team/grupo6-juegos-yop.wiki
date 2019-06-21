@@ -19,7 +19,7 @@ El objetivo es crear una web para que los clientes puedan adquirir los productos
 
 ## Entrega 1
 
-En esta entrega se suman las funcionalidades de API en backend para CRUD, JWT, Notificaciones de MP y la persistencia en postgres y CD en heroku
+En esta entrega se suman las funcionalidades de API en backend para CRUD, JWT, Notificaciones de Mercado Pago y la persistencia en PostgreSQL y CD en Heroku.
 
 ### Arquitectura
 
@@ -44,7 +44,7 @@ __Servicios API__:
 | POST   | auth/token                 | { "username": username, "password ": password }                        |
 
 
-**Persistencia**: Se decide utilizar bases de datos relacionales y para el proyecto se utiliza postgres.
+**Persistencia**: Se decide utilizar bases de datos relacionales y para el proyecto se utiliza PostgreSQL.
 
 ### Diagrama de casos de uso
 ![](https://i.ibb.co/x2DKzzR/Casos-De-Uso-2-1.png)
