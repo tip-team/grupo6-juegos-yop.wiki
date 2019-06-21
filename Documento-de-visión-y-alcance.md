@@ -33,7 +33,7 @@ Cuando un cliente ve un producto en la web  y esta interesado en comprarlo debe 
 
 ##### Objetivos
 
-El objetivo es crear aplicación web para que los clientes puedan adquirir los productos de manera online. 
+El objetivo es crear una aplicación web para que los clientes puedan adquirir los productos de manera online. 
 
 ##### Alcance
 
