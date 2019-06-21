@@ -1,6 +1,6 @@
 ## Que es Juegos Yop
 
-Juegos Yop es una empresa que realizan juguetes por medio de roto moldeado plástico.
+Juegos Yop es una empresa que realiza juguetes por medio de roto moldeado plástico.
 
 ## Presentación  
 Link a la [presentación.](https://www.powtoon.com/online-presentation/fuX3XpXbtLi/juegos-yop/?mode=movie)  
