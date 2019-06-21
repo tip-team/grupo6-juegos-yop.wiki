@@ -37,7 +37,13 @@ El objetivo es crear una aplicación web para que los clientes puedan adquirir l
 
 ##### Alcance
 
-El alcance del proyecto contempla el desarrollo de una aplicación web con diseño responsive para ser utilizada en navegadores desktop y mobile. El proyecto será ejecutado dentro de un plazo de 4 meses posteriores a su aprobación, con incrementos basados en iteraciones de un mes de duración.  
-La primera iteración consistirá en la entrega de una prueba de concepto (POC). La cuarta iteración sera la entrega final del proyecto.    
-El código fuente y estructura de las aplicaciones, servicios web y base de datos serán provistos dentro del sistema de control de versiones github.  
-Se proveerá la documentación correspondiente a la plataforma. 
+El alcance del proyecto contempla el desarrollo de una aplicación web con diseño responsive para ser utilizada en navegadores desktop y mobile. El proyecto será ejecutado dentro de un plazo de 4 meses posteriores a su aprobación, con incrementos basados en iteraciones de un mes de duración.
+<br />
+<br />
+La primera entrega consistirá en la entrega de una prueba de concepto (POC). La cuarta iteración será la entrega final del proyecto.
+<br />
+<br />
+El código fuente será provisto dentro del sistema de control de versiones Github. Y los servicios web y base de datos se encontrarán hosteados en Heroku / Google Cloud Platform.
+<br />
+<br />
+Se proveerá la documentación correspondiente a la plataforma dentro de la Wiki de Github.
