@@ -1,10 +1,10 @@
 Diagrama de Casos de Uso
 
-![](https://i.ibb.co/gzXCC5h/Casos-De-Uso-2-1-1-1-1-1.png)
+![](https://i.ibb.co/C22Ttw2/Casos-De-Uso-2-1-1-1-1-4.png)
 
 Comprar producto: El usuario ingresa a la pagina y compra un producto.  
-Contactar: El usuario ingresa a la pagina y completa el formulario de contacto.  
-Contactar: El usuario ingresa a la pagina y utiliza el chat.  
+Contactar-mail: El usuario ingresa a la pagina y completa el formulario de contacto.  
+Contactar-chat: El usuario ingresa a la pagina y utiliza el chat.  
 
 API CRUD productos:  
 * Se obtiene vía GET la lista de productos.  
