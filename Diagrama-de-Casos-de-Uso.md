@@ -4,6 +4,7 @@ Diagrama de Casos de Uso
 
 Comprar producto: El usuario ingresa a la pagina y compra un producto.  
 Contactar: El usuario ingresa a la pagina y completa el formulario de contacto.  
+Contactar: El usuario ingresa a la pagina y utiliza el chat.  
 
 API CRUD productos:  
 * Se obtiene vía GET la lista de productos.  
